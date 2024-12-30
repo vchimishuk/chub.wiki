@@ -1,0 +1,2 @@
+### How to start using Chub?
+Simply run Chub using `go run main.go` command from the Chub source directory. Use [asp](https://github.com/vchimishuk/asp) or [chubc](https://github.com/vchimishuk/chubc) client to control Chub daemon.
